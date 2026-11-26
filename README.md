@@ -3,6 +3,11 @@ description: "The event-sourced session log and in-memory store for users and ma
 kind: "package-reference"
 ---
 
+> **Moved.** The source of this package now lives in
+> `astra-harness/packages/core/session`. This repository is kept
+> archived for history; develop in the harness tree instead.
+
+
 # astra-dsh-session
 
 English | [中文](README.zh.md)
