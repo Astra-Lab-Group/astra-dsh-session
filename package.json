@@ -6,7 +6,7 @@
     "synced": "0.2.2-rc.3",
     "compat": ">=0.2.2-rc.3 <=0.2.2-rc.5"
   },
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "type": "module",
   "main": "lib/types/index.js",
   "types": "lib/types/index.d.ts",
@@ -72,9 +72,7 @@
     "@deepseek-ai/dsh-llm": "^0.2.3-alpha.4",
     "@deepseek-ai/dsh-brand": "^0.2.3-alpha.4",
     "@deepseek-ai/dsh-util-values": "^0.2.3-alpha.4",
-    "@deepseek-ai/dsh-typert-protocol": "^0.2.3-alpha.4"
-  },
-  "peerDependencies": {
+    "@deepseek-ai/dsh-typert-protocol": "^0.2.3-alpha.4",
     "@deepseek-ai/dsh-scope": "^0.2.3-alpha.4",
     "@deepseek-ai/cordis": "^4.1.0"
   }
