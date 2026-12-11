@@ -15,24 +15,28 @@ pairs:
     zh: 理解实现
   - en: Further Exploration
     zh: 进一步探索
+  - en: Upstream compatibility
+    zh: 上游兼容性
   - en: Model Experience
     zh: 模型体验
   - en: Known Limitations and Deferred Work
     zh: 已知限制与延期工作
 en:
   Summary: 309e3faf31903c4b
-  Table of Contents: f915f80b5577f77a
+  Table of Contents: 50552b8e9d0b86d2
   Use this package: c26140cd3ea4760d
   Understand the implementation: 03ade19f70b1cfcb
-  Further Exploration: d3edc9efe654cb64
+  Further Exploration: 120a80fae8f46b3e
+  Upstream compatibility: 9b8e15eb9ebee0c6
   Model Experience: 32d4d59b17fd532a
   Known Limitations and Deferred Work: 4b65dc672726ac60
 
 zh:
   概述: 598e688e6c5a49b6
-  目录: 86f4051c16e0396b
+  目录: a4af5c3c25652d87
   使用本包: afd55b3e687b16d5
   理解实现: 74886363f9ed1cd5
-  进一步探索: 0fd93d7310d429b5
+  进一步探索: a65b500709cd6da0
+  上游兼容性: 621a33e428c2a975
   模型体验: 4d6ede678b9c00fb
   已知限制与延期工作: 4c0b9e4f60c44e2b

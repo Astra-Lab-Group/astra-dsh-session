@@ -16,6 +16,7 @@ kind: "package-reference"
 - [使用本包](#use-this-package)
 - [理解实现](#understand-the-implementation)
 - [进一步探索](#further-exploration)
+- [上游兼容性](#upstream-compatibility)
 - [模型体验](#model-experience)
 - [已知限制与延期工作](#known-limitations-and-deferred-work)
 - [开发备注](#dev-note)
@@ -148,6 +149,26 @@ session.deriveMessages()         // the derived model history
 - [Core 子系统](../../../docs/subsystems/core.zh.md)——写入并派生会话的循环。
 - [生成持久化目录](../../../docs/persistence-catalog.zh.md)——每个会话事件及其载荷与声明位置。
 - [core 分组地图](../README.zh.md)——core 各包如何组合。
+
+-----
+
+<a id="upstream-compatibility"></a>
+## 上游兼容性
+
+`astra-dsh-session` 是本 harness 对 `@deepseek-ai/dsh-session` 的 fork。
+每次 harness 发版都会锁定上次同步的上游版本——本版锁定 `0.2.2-rc.3`（树内
+包仍带着该版本号）——并在包中声明已按**超集**验证过的上游范围：
+**`>=0.2.2-rc.3 <=0.2.2-rc.5`**，即整个 `0.2.2-rc` 线。范围内的每个版本都
+逐一比对过：导出面、`Session` 与 `SessionStore` 方法集、事件词表与载荷形状
+完全一致，外加本 fork 的增补（`Session.events`、`SessionStore.rewind`）。
+`0.2.3-alpha` 线不在范围内：上游把 `Session` 重构为 interface、实现拆入
+`@deepseek-ai/dsh-session-store`，并新增了本包没有的校验 API——因此该范围
+只在 harness 发版重新同步并复验后才会移动。
+
+在钉住该范围的组合中用本包替代上游包，需要一次 specifier 重定向——用 pnpm
+override 把 `@deepseek-ai/dsh-session` 指到本包。包名与 typert 线符号按设计
+携带本包身份；没有重定向时，名义类类型仍是两个不同的类型，上游插件的增补
+（`declare module '@deepseek-ai/dsh-session/types'`）也无处落地。
 
 -----
 

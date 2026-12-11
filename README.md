@@ -16,6 +16,7 @@ English | [中文](README.zh.md)
 - [Use this package](#use-this-package)
 - [Understand the implementation](#understand-the-implementation)
 - [Further Exploration](#further-exploration)
+- [Upstream compatibility](#upstream-compatibility)
 - [Model Experience](#model-experience)
 - [Known Limitations and Deferred Work](#known-limitations-and-deferred-work)
 - [Dev Note](#dev-note)
@@ -148,6 +149,33 @@ The package-level contract is enough for most consumers; read these when you nee
 - [Core subsystem](../../../docs/subsystems/core.md) — the loop that writes and derives from sessions.
 - [Generated persistence catalog](../../../docs/persistence-catalog.md) — every session event with its payload and declaration site.
 - [Core group map](../README.md) — how the core packages compose.
+
+-----
+
+<a id="upstream-compatibility"></a>
+## Upstream compatibility
+
+`astra-dsh-session` is this harness's fork of `@deepseek-ai/dsh-session`.
+Each harness release locks the upstream version it last synced from — this
+one is `0.2.2-rc.3`, the version the in-tree package still carries — and this
+package declares the upstream range it has been verified against as a
+**superset**: **`>=0.2.2-rc.3 <=0.2.2-rc.5`**, the whole `0.2.2-rc` line.
+Every version in that range was compared directly: identical export surface,
+identical `Session` and `SessionStore` method sets, identical event
+vocabulary and payload shapes, plus this fork's additions (`Session.events`,
+`SessionStore.rewind`). The `0.2.3-alpha` line is outside the range:
+upstream reworked `Session` into an interface with the implementation in
+`@deepseek-ai/dsh-session-store` and added validation APIs this package does
+not carry, so the range moves only when a harness release re-syncs and
+re-verifies it.
+
+Substituting this package for the upstream one inside a composition pinned
+to that range needs a specifier redirect — a pnpm override mapping
+`@deepseek-ai/dsh-session` to this package. The package name and the typert
+wire symbols carry this package's identity by design; without the redirect
+the nominal class types stay two distinct types and upstream plugin
+augmentations (`declare module '@deepseek-ai/dsh-session/types'`) land
+nowhere.
 
 -----
 
