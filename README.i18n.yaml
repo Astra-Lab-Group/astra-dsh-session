@@ -5,30 +5,34 @@
 # re-recorded.
 
 pairs:
-  - en: Description
-    zh: 描述
-  - en: Quick Start
-    zh: 快速开始
-  - en: Usage
-    zh: 用法
-  - en: Development
-    zh: 开发
-  - en: Contributing
-    zh: 参与贡献
-  - en: Licence
-    zh: 许可证
+  - en: Summary
+    zh: 概述
+  - en: Table of Contents
+    zh: 目录
+  - en: Use this package
+    zh: 使用本包
+  - en: Understand the implementation
+    zh: 理解实现
+  - en: Further Exploration
+    zh: 进一步探索
+  - en: Model Experience
+    zh: 模型体验
+  - en: Known Limitations and Deferred Work
+    zh: 已知限制与延期工作
 en:
-  Description: 6b2ffc0d89cd4121
-  Quick Start: a99dfdfa32021b68
-  Usage: e48c321ac20e3691
-  Development: b4a21f0c5926320d
-  Contributing: 2dc5e2a2a8873475
-  Licence: d56ffbb29b3f9430
+  Summary: 309e3faf31903c4b
+  Table of Contents: f915f80b5577f77a
+  Use this package: c26140cd3ea4760d
+  Understand the implementation: 03ade19f70b1cfcb
+  Further Exploration: d3edc9efe654cb64
+  Model Experience: 32d4d59b17fd532a
+  Known Limitations and Deferred Work: 4b65dc672726ac60
 
 zh:
-  描述: 3e6d1de5d8a073ce
-  快速开始: 906aa5d8443d7a9e
-  用法: d176a862b96f6734
-  开发: 60263509de266978
-  参与贡献: 9bb2aa3fb7e6b7c7
-  许可证: 6e1807d0e4a193d5
+  概述: 598e688e6c5a49b6
+  目录: 86f4051c16e0396b
+  使用本包: afd55b3e687b16d5
+  理解实现: 74886363f9ed1cd5
+  进一步探索: 0fd93d7310d429b5
+  模型体验: 4d6ede678b9c00fb
+  已知限制与延期工作: 4c0b9e4f60c44e2b
