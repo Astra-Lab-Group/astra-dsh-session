@@ -37,6 +37,9 @@ jobs:
         GIT_CONFIG_COUNT: "1"
         GIT_CONFIG_KEY_0: safe.directory
         GIT_CONFIG_VALUE_0: "*"
+        # Substitute order without a code change: prepare-guix.sh reads this and
+        # falls back to its own default when the variable is unset or empty.
+        SUBSTITUTE_URLS: ${{ vars.SUBSTITUTE_URLS }}
     steps:
       - uses: actions/checkout@v4
 
