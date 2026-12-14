@@ -86,6 +86,12 @@ The logical `SessionHeader.isSeeded` field reports whether fork history exists w
 
 `session.append(type, data, ...opts)` appends one event and returns that event. `session.append(inputs)` accepts a readonly array of positional `[type, data, ...opts]` tuples (`SessionEventInput`) and returns the committed events in input order; an empty array appends nothing. Array admission validates every candidate and synchronous dispatch before changing the log or message surface, so observers read the complete committed group. Persistence listeners retain their own durability rules; array admission alone does not guarantee crash-atomic storage.
 
+### Rewind a session
+
+`ctx.sessions.rewind(sourceId, seq)` forks a live session at an inclusive event sequence and returns the new branch id. The source keeps every event and the caller's conversation never moves; resuming the branch is a separate act.
+
+The model-facing tool ships with this package: mount `astra-dsh-session/rewind` beside the session store to register `session_rewind` and its prompt section. The tool authorizes its target with the session-query workspace rule, so a caller may rewind its own session or another session in the same working directory.
+
 ### Flush durable state
 
 `ctx.sessions.flush(session)` dispatches the awaited durability checkpoint: every persistence listener flushes and the call settles after all of them. A producer that needs an immediate durability barrier awaits it instead of assuming the write-behind drained.

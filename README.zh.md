@@ -86,6 +86,12 @@ session.deriveMessages()         // the derived model history
 
 `session.append(type, data, ...opts)` 追加一个事件并返回该事件。`session.append(inputs)` 接受位置参数元组 `[type, data, ...opts]`（`SessionEventInput`）的只读数组，并按输入顺序返回已提交事件；空数组不追加任何内容。数组准入会在改变日志或surface前验证所有候选和同步分发，因此观察者读取完整的已提交组。持久化监听器保留各自的持久性规则；仅数组准入不保证进程崩溃时整组存储的原子性。
 
+### 回退会话
+
+`ctx.sessions.rewind(sourceId, seq)` 在包含边界的事件序号上 fork 一个活动会话，返回新分支 id。源会话保留全部事件，调用方所在会话不会移动；恢复该分支是另一回事。
+
+模型可见的工具随本包发布：在会话存储旁挂载 `astra-dsh-session/rewind`，即注册 `session_rewind` 及其提示节。该工具用会话检索的工作区规则授权目标，因此调用方可以回退自己的会话，或同一工作目录下的其他会话。
+
 ### 刷新持久状态
 
 `ctx.sessions.flush(session)` 分发需等待完成的持久性检查点：每个持久化监听器都会刷新，调用在所有监听器结算后完成。需要立即持久性屏障的生产方应等待它，而不是假定延后写入已经排空。
