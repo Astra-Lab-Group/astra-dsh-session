@@ -1,12 +1,12 @@
 {
   "name": "astra-dsh-session",
-  "description": "Session state for the Astra harness: canonical envelopes, sequence ranges, forks, and repair.",
+  "description": "Session state for the Astra harness: canonical envelopes, sequence ranges, forks, rewinds, and repair.",
   "upstream": {
     "package": "@deepseek-ai/dsh-session",
     "synced": "0.2.2-rc.3",
     "compat": ">=0.2.2-rc.3 <=0.2.2-rc.5"
   },
-  "version": "0.1.0-alpha.4",
+  "version": "0.1.0-alpha.5",
   "type": "module",
   "main": "lib/types/index.js",
   "types": "lib/types/index.d.ts",
@@ -28,6 +28,10 @@
     "./surface": {
       "types": "./lib/types/surface.d.ts",
       "default": "./lib/types/surface.js"
+    },
+    "./rewind": {
+      "types": "./lib/types/rewind.d.ts",
+      "default": "./lib/types/rewind.js"
     }
   },
   "files": [
@@ -59,7 +63,16 @@
     "@types/node": "^24.0.0",
     "typescript": "5.9.3",
     "vitest": "3.2.4",
-    "@deepseek-ai/dsh-typert-registry": "^0.2.3-alpha.4",
+    "@deepseek-ai/cordis": "^4.1.0",
+    "@deepseek-ai/dsh-agent": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-projection": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-query": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-system-prompt": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tool-executor-native": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tool-session-query": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tool-testkit": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-typert-registry": "0.2.2-rc.5",
     "fast-check": "^4.11.0",
     "mdast-util-from-markdown": "^2.1.0",
     "mdast-util-gfm": "^3.1.0",
@@ -69,11 +82,23 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@deepseek-ai/dsh-llm": "^0.2.3-alpha.4",
-    "@deepseek-ai/dsh-brand": "^0.2.3-alpha.4",
-    "@deepseek-ai/dsh-util-values": "^0.2.3-alpha.4",
-    "@deepseek-ai/dsh-typert-protocol": "^0.2.3-alpha.4",
-    "@deepseek-ai/dsh-scope": "^0.2.3-alpha.4",
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-brand": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-util-values": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-typert-protocol": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-scope": "0.2.2-rc.5",
     "@deepseek-ai/cordis": "^4.1.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tool-session-query": "0.2.2-rc.5"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tool-session-query": {
+      "optional": true
+    }
   }
 }
