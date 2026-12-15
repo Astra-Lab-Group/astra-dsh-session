@@ -4,6 +4,14 @@ All notable changes to this package are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.0-alpha.7] — 2026-12-15
+
+### Fixed
+
+- The `upstream.compat` declaration names the whole tested window again:
+  `>=0.2.2-rc.3 <=0.2.2-rc.5`. The alpha.6 publish carried the ceiling as
+  `0.2.2-rc.3` because the dependency-edge pin rewrote the field in passing.
+
 ## [0.1.0-alpha.6] — 2026-12-15
 
 ### Fixed
