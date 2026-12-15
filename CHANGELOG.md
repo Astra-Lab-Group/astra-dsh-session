@@ -4,6 +4,15 @@ All notable changes to this package are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.0-alpha.6] — 2026-12-15
+
+### Fixed
+
+- The upstream dependency edges return to the harness base release
+  `0.2.2-rc.3`. The alpha.5 edges pointed at `0.2.2-rc.5`, outside the
+  compatibility window the package declares, so a harness pinned to
+  `0.2.2-rc.3` refused to mount it.
+
 ## [0.1.0-alpha.5] — 2026-12-14
 
 ### Added
