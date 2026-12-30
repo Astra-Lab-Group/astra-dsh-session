@@ -9,8 +9,8 @@ import SessionStore, {
   SessionId,
   SessionLogOffset,
   SessionSeq,
-} from 'astra-dsh-session'
-import type { SessionEvent } from 'astra-dsh-session'
+} from '@astra-lab-group/astra-dsh-session'
+import type { SessionEvent } from '@astra-lab-group/astra-dsh-session'
 import type { PluginRequestFixture } from './plugin-records.type-test.ts'
 
 /** One user turn opening, so a record lands between model-visible events. */

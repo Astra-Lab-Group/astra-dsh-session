@@ -1,10 +1,10 @@
-# AGENTS.md — astra-dsh-session
+# AGENTS.md — @astra-lab-group/astra-dsh-session
 
 ## Scope
 
 Session state for the Astra harness: canonical envelopes, sequence ranges,
 forks, repair, and the surface projection, published as
-`astra-dsh-session`.
+`@astra-lab-group/astra-dsh-session`.
 
 Out of scope, deliberately: persistence backends, projection policy and the
 compaction/rewind strategies that consume this state. Those live in the

@@ -1,6 +1,6 @@
 /** Compile-time calls to the public plugin-record writer; excluded from production declarations. */
-import { appendPluginRecord, pluginRecordOf } from 'astra-dsh-session'
-import type { Session, SessionEvent } from 'astra-dsh-session'
+import { appendPluginRecord, pluginRecordOf } from '@astra-lab-group/astra-dsh-session'
+import type { Session, SessionEvent } from '@astra-lab-group/astra-dsh-session'
 import type { LlmCallConfig, RequestUserInput } from '@deepseek-ai/dsh-llm'
 
 /** An independent request with domain interfaces and immutable message arrays. */
@@ -9,7 +9,7 @@ export interface PluginRequestFixture {
   readonly messages: readonly RequestUserInput[]
 }
 
-declare module 'astra-dsh-session/types' {
+declare module '@astra-lab-group/astra-dsh-session/types' {
   interface PluginRecordMap {
     'plugin:test/state': { count: number }
     'plugin:test/echo': Record<string, never>

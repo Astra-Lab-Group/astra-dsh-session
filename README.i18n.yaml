@@ -24,19 +24,19 @@ pairs:
 en:
   Summary: 309e3faf31903c4b
   Table of Contents: 50552b8e9d0b86d2
-  Use this package: d1f9e529fcfe3481
+  Use this package: dfba25ca2b046bfe
   Understand the implementation: 03ade19f70b1cfcb
   Further Exploration: 120a80fae8f46b3e
-  Upstream compatibility: 9b8e15eb9ebee0c6
+  Upstream compatibility: a1b29bb0f2abf583
   Model Experience: 32d4d59b17fd532a
   Known Limitations and Deferred Work: 4b65dc672726ac60
 
 zh:
   概述: 598e688e6c5a49b6
   目录: a4af5c3c25652d87
-  使用本包: 6bf2278b6047b399
+  使用本包: dde648c8bb0c3798
   理解实现: 74886363f9ed1cd5
   进一步探索: a65b500709cd6da0
-  上游兼容性: 621a33e428c2a975
+  上游兼容性: 4548f5d70352b7c8
   模型体验: 4d6ede678b9c00fb
   已知限制与延期工作: 4c0b9e4f60c44e2b

@@ -1,6 +1,6 @@
 /**
  * Ownership of one unpublished Session before registry publication.
- * @module astra-dsh-session/preparation
+ * @module @astra-lab-group/astra-dsh-session/preparation
  */
 
 import type { Session } from './index.ts'

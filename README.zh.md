@@ -3,7 +3,7 @@ description: "面向用户与维护者的事件溯源会话日志与内存存储
 kind: "package-reference"
 ---
 
-# astra-dsh-session
+# @astra-lab-group/astra-dsh-session
 
 [English](README.md) | 中文
 
@@ -72,7 +72,7 @@ session.deriveMessages()         // the derived model history
 
 `appendPluginRecord(session, type, data)` 为 `packages/experimental/` 下的包追加一条插件记录；`verify-plugin-record-callers` 检查拒绝本仓库中任何其他生产调用方。本仓库之外的插件同样不得调用它，尽管仓库检查无法检查它们。
 
-在所属实验性包的 `src/` 中，通过 `astra-dsh-session/types` 的 `PluginRecordMap` 为每条记录声明描述与显式 payload 类型注解。名称使用 `plugin:<owner>/<record>`，其中 `owner` 是包名去掉前缀后的部分：带旧前缀时去掉 `@deepseek-ai/dsh-experimental-`，否则去掉 `@deepseek-ai/dsh-`；例如 `plugin:pi-extensions/entry`。TypeScript 按声明检查每个名称与 payload；写入方运行时的 JSON 快照拒绝无法无损保留的值。扩展自定义名称或其他动态名称放在已声明记录的 payload 中。
+在所属实验性包的 `src/` 中，通过 `@astra-lab-group/astra-dsh-session/types` 的 `PluginRecordMap` 为每条记录声明描述与显式 payload 类型注解。名称使用 `plugin:<owner>/<record>`，其中 `owner` 是包名去掉前缀后的部分：带旧前缀时去掉 `@deepseek-ai/dsh-experimental-`，否则去掉 `@deepseek-ai/dsh-`；例如 `plugin:pi-extensions/entry`。TypeScript 按声明检查每个名称与 payload；写入方运行时的 JSON 快照拒绝无法无损保留的值。扩展自定义名称或其他动态名称放在已声明记录的 payload 中。
 
 [实验性持久化目录](../../../docs/experimental-persistence-catalog.zh.md)列出当前插件记录声明及其所属包、描述、payload 类型注解与源文件。这些声明与 `SessionEventMap`、展开的持久化 schema、已发布类型历史及 `KNOWN_SESSION_EVENT_TYPES` 分开。记录带有 `ignorable: true`：不认识某条记录的构建在读取时保留并跳过它。记录从不进入模型可见的 surface。resume 与 fork 随日志其余部分一起携带它们；Session 格式迁移以尽力而为的方式保留它们。
 
@@ -90,7 +90,7 @@ session.deriveMessages()         // the derived model history
 
 `ctx.sessions.rewind(sourceId, seq)` 在包含边界的事件序号上 fork 一个活动会话，返回新分支 id。源会话保留全部事件，调用方所在会话不会移动；恢复该分支是另一回事。
 
-模型可见的工具随本包发布：在会话存储旁挂载 `astra-dsh-session/rewind`，即注册 `session_rewind` 及其提示节。该工具用会话检索的工作区规则授权目标，因此调用方可以回退自己的会话，或同一工作目录下的其他会话。
+模型可见的工具随本包发布：在会话存储旁挂载 `@astra-lab-group/astra-dsh-session/rewind`，即注册 `session_rewind` 及其提示节。该工具用会话检索的工作区规则授权目标，因此调用方可以回退自己的会话，或同一工作目录下的其他会话。
 
 ### 刷新持久状态
 
@@ -161,7 +161,7 @@ session.deriveMessages()         // the derived model history
 <a id="upstream-compatibility"></a>
 ## 上游兼容性
 
-`astra-dsh-session` 是本 harness 对 `@deepseek-ai/dsh-session` 的 fork。
+`@astra-lab-group/astra-dsh-session` 是本 harness 对 `@deepseek-ai/dsh-session` 的 fork。
 每次 harness 发版都会锁定上次同步的上游版本——本版锁定 `0.2.2-rc.3`（树内
 包仍带着该版本号）——并在包中声明已按**超集**验证过的上游范围：
 **`>=0.2.2-rc.3 <=0.2.2-rc.5`**，即整个 `0.2.2-rc` 线。范围内的每个版本都

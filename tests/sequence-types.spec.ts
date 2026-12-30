@@ -10,7 +10,7 @@ import {
   type SessionHeader,
   type SessionSeq as SessionSeqType,
   type SessionSeqCursor,
-} from 'astra-dsh-session'
+} from '@astra-lab-group/astra-dsh-session'
 
 describe('Session log positions', () => {
   it('admits non-negative safe integers into distinct sequence roles', () => {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { SessionEvent, SurfaceEvent, SurfaceEventType } from 'astra-dsh-session'
+import type { SessionEvent, SurfaceEvent, SurfaceEventType } from '@astra-lab-group/astra-dsh-session'
 import {
   Session,
   SessionId,
@@ -11,8 +11,8 @@ import {
   isReplacementSurfaceEvent,
   isSurfaceEligibleType,
   isSurfaceEvent,
-} from 'astra-dsh-session'
-import { SurfaceManager } from 'astra-dsh-session/surface'
+} from '@astra-lab-group/astra-dsh-session'
+import { SurfaceManager } from '@astra-lab-group/astra-dsh-session/surface'
 import {
   MessageId,
   ToolCallId,

@@ -1,5 +1,5 @@
 {
-  "name": "astra-dsh-session",
+  "name": "@astra-lab-group/astra-dsh-session",
   "description": "Session state for the Astra harness: canonical envelopes, sequence ranges, forks, rewinds, and repair.",
   "upstream": {
     "package": "@deepseek-ai/dsh-session",

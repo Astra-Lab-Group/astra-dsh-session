@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { Context } from '@deepseek-ai/cordis'
-import SessionStore, { SessionId } from 'astra-dsh-session'
+import SessionStore, { SessionId } from '@astra-lab-group/astra-dsh-session'
 import TypertRegistry from '@deepseek-ai/dsh-typert-registry'
 
 describe('Session Typert provider', () => {
@@ -16,8 +16,8 @@ describe('Session Typert provider', () => {
       parameter: 'session',
       wire: 'sessionId',
       resource: 'session',
-      hostTypeSymbol: 'astra-dsh-session#Session',
-      wireTypeSymbol: 'astra-dsh-session/types#SessionId',
+      hostTypeSymbol: '@astra-lab-group/astra-dsh-session#Session',
+      wireTypeSymbol: '@astra-lab-group/astra-dsh-session/types#SessionId',
     })
     expect(lookup?.resolve(session.id)).toBe(session)
 

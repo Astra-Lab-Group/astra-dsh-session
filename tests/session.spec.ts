@@ -12,8 +12,8 @@ import SessionStore, {
   SessionLogOffset,
   SessionSeq,
   snapshotSessionEvent,
-} from 'astra-dsh-session'
-import type { CreateSessionOptions, SessionEventType, SessionHeader, SessionSurface } from 'astra-dsh-session'
+} from '@astra-lab-group/astra-dsh-session'
+import type { CreateSessionOptions, SessionEventType, SessionHeader, SessionSurface } from '@astra-lab-group/astra-dsh-session'
 
 declare module '@deepseek-ai/dsh-llm' {
   interface MessageSourceMap {

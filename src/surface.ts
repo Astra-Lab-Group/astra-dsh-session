@@ -5,7 +5,7 @@
  * Browser-safe: web clients consume this subpath export, so it must stay free
  * of `node:` imports (they break the vite bundle).
  *
- * @module astra-dsh-session/surface
+ * @module @astra-lab-group/astra-dsh-session/surface
  */
 
 import type { Message, ToolSchema } from '@deepseek-ai/dsh-llm'

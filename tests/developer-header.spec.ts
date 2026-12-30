@@ -2,9 +2,9 @@
 import { describe, expect, it } from 'vitest'
 import { createDeveloperMessage } from '@deepseek-ai/dsh-llm'
 import type { ToolSchema } from '@deepseek-ai/dsh-llm'
-import { Session, SessionId, SessionLogOffset, SessionSeq } from 'astra-dsh-session'
-import type { SessionEvent } from 'astra-dsh-session'
-import { buildForkSeed } from 'astra-dsh-session/fork'
+import { Session, SessionId, SessionLogOffset, SessionSeq } from '@astra-lab-group/astra-dsh-session'
+import type { SessionEvent } from '@astra-lab-group/astra-dsh-session'
+import { buildForkSeed } from '@astra-lab-group/astra-dsh-session/fork'
 import { foldSurface } from '../src/surface.ts'
 
 const first: ToolSchema = { name: 'search', description: 'First', parameters: { type: 'object' } }

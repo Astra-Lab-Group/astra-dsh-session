@@ -4,7 +4,7 @@
  * and the caller's conversation never moves; resuming the branch is a separate
  * act. Authorization reuses the session-query tool family's workspace rule.
  *
- * @module astra-dsh-session/rewind
+ * @module @astra-lab-group/astra-dsh-session/rewind
  */
 
 import type { Context } from '@deepseek-ai/cordis'
