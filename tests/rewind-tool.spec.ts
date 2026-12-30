@@ -10,7 +10,7 @@ import SessionStore, {
   type Session,
   type SessionHeader,
   type SessionId as SessionIdValue,
-} from 'astra-dsh-session'
+} from '@astra-lab-group/astra-dsh-session'
 import SessionProjectionRegistry from '@deepseek-ai/dsh-session-projection'
 import SessionQueryEngine, {
   type SessionEventSearchPage,
@@ -22,7 +22,7 @@ import SessionQueryEngine, {
 } from '@deepseek-ai/dsh-session-query'
 import SystemPrompt from '@deepseek-ai/dsh-system-prompt'
 import ToolRuntime, { type ToolExecutionResult } from '@deepseek-ai/dsh-tools'
-import * as ToolSessionRewind from 'astra-dsh-session/rewind'
+import * as ToolSessionRewind from '@astra-lab-group/astra-dsh-session/rewind'
 
 const activeContexts: Context[] = []
 

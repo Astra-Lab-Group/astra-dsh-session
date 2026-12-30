@@ -3,7 +3,7 @@
  * the derived LLM message history. Persistence is a plugin concern (subscribe
  * to `session/event`, drain on `session/flush`).
  *
- * @module astra-dsh-session
+ * @module @astra-lab-group/astra-dsh-session
  */
 
 import { Context, Service } from '@deepseek-ai/cordis'
@@ -1183,8 +1183,8 @@ export class SessionStore extends Service {
         parameter: 'session',
         wire: 'sessionId',
         resource: 'session',
-        hostTypeSymbol: 'astra-dsh-session#Session',
-        wireTypeSymbol: 'astra-dsh-session/types#SessionId',
+        hostTypeSymbol: '@astra-lab-group/astra-dsh-session#Session',
+        wireTypeSymbol: '@astra-lab-group/astra-dsh-session/types#SessionId',
         resolve: sessionId => this.get(sessionId),
       })
     })

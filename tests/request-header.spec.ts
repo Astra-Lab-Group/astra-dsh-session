@@ -1,8 +1,8 @@
 /** Request-header canonicalization, equality, and snapshot folding. */
 
 import { describe, expect, it } from 'vitest'
-import { Session, SessionId, SessionSeq, canonicalHeader, foldRequestHeader, headerEquals } from 'astra-dsh-session'
-import type { EpochHeader, SessionEvent } from 'astra-dsh-session'
+import { Session, SessionId, SessionSeq, canonicalHeader, foldRequestHeader, headerEquals } from '@astra-lab-group/astra-dsh-session'
+import type { EpochHeader, SessionEvent } from '@astra-lab-group/astra-dsh-session'
 import { createUserMessage, ReasoningEffortId } from '@deepseek-ai/dsh-llm'
 import type { ToolSchema } from '@deepseek-ai/dsh-llm'
 

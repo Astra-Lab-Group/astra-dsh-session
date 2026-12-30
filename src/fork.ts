@@ -1,6 +1,6 @@
 /**
  * Fork seed construction over an exact source-event prefix.
- * @module astra-dsh-session/fork
+ * @module @astra-lab-group/astra-dsh-session/fork
  */
 
 import { openTurnClosers } from './repair.ts'

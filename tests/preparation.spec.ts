@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { Session, SessionId, SessionPreparation } from 'astra-dsh-session'
+import { Session, SessionId, SessionPreparation } from '@astra-lab-group/astra-dsh-session'
 
 describe('SessionPreparation', () => {
   it('retains the exact Session and releases provider state only once', () => {

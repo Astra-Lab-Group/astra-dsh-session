@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { decodeSeqRanges, encodeSeqRanges, SessionSeq } from 'astra-dsh-session'
+import { decodeSeqRanges, encodeSeqRanges, SessionSeq } from '@astra-lab-group/astra-dsh-session'
 
 const seqs = (values: readonly number[]) => values.map(SessionSeq)
 

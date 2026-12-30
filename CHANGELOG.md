@@ -26,7 +26,7 @@ All notable changes to this package are recorded here. The format follows
 ### Added
 
 - The model-facing rewind tool ships with the session package: mount
-  `astra-dsh-session/rewind` to register `session_rewind` and its prompt
+  `@astra-lab-group/astra-dsh-session/rewind` to register `session_rewind` and its prompt
   section. `ctx.sessions.rewind(sourceId, seq)` forks a live session at an
   inclusive event sequence and returns the new branch id.
 

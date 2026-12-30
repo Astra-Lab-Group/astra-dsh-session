@@ -7,7 +7,7 @@ import type { MessageSource } from '@deepseek-ai/dsh-llm'
  */
 
 import { describe, expect, it } from 'vitest'
-import { Session, SessionId } from 'astra-dsh-session'
+import { Session, SessionId } from '@astra-lab-group/astra-dsh-session'
 
 type CheckpointSource = Extract<MessageSource, { readonly kind: 'compact-checkpoint' }>
 

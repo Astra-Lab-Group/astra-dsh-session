@@ -2,8 +2,8 @@
 import { describe, expect, it } from 'vitest'
 import { createDeveloperMessage, projectToolUpdates } from '@deepseek-ai/dsh-llm'
 import type { ContentBlock, ToolSchema } from '@deepseek-ai/dsh-llm'
-import { Session, SessionId, SessionLogOffset, SessionSeq } from 'astra-dsh-session'
-import type { SessionEvent } from 'astra-dsh-session'
+import { Session, SessionId, SessionLogOffset, SessionSeq } from '@astra-lab-group/astra-dsh-session'
+import type { SessionEvent } from '@astra-lab-group/astra-dsh-session'
 import { ToolHistoryProjection } from '../src/tool-history.ts'
 
 const search: ToolSchema = { name: 'search', description: 'Search', parameters: {} }

@@ -1,6 +1,6 @@
 /** Compile-time checks for single and multiple event admission. */
 import { expectTypeOf } from 'vitest'
-import type { Session, SessionEvent, SessionEventInput } from 'astra-dsh-session'
+import type { Session, SessionEvent, SessionEventInput } from '@astra-lab-group/astra-dsh-session'
 import type { UserMessage } from '@deepseek-ai/dsh-llm'
 
 /**

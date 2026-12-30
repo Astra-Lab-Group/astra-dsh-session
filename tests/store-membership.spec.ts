@@ -7,10 +7,10 @@ import SessionStore, {
   SessionId,
   SessionLogOffset,
   SessionSeq,
-} from 'astra-dsh-session'
-import type { SessionEvent } from 'astra-dsh-session'
+} from '@astra-lab-group/astra-dsh-session'
+import type { SessionEvent } from '@astra-lab-group/astra-dsh-session'
 
-declare module 'astra-dsh-session/types' {
+declare module '@astra-lab-group/astra-dsh-session/types' {
   interface PluginRecordMap {
     'plugin:test/store-membership': { value: number }
   }

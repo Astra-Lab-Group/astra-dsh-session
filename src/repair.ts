@@ -2,7 +2,7 @@
  * Pending tool-result recovery shared by failed live steps, interrupted logs,
  * and fork seeds. Tail repair preserves closed steps and supplies only missing
  * tool results and lifecycle boundaries, with cause-specific retry guidance.
- * @module astra-dsh-session/repair
+ * @module @astra-lab-group/astra-dsh-session/repair
  */
 
 import { brandString } from '@deepseek-ai/dsh-brand'
