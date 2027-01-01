@@ -11,7 +11,7 @@ import type { Context } from '@deepseek-ai/cordis'
 import { HarnessError } from '@deepseek-ai/dsh-llm'
 import { SessionSeq, type SessionId } from './index.ts'
 import { defineTool, type GenericCallView, type ToolRunContext } from '@deepseek-ai/dsh-tools'
-import { workspaceAccess } from '@deepseek-ai/dsh-tool-session-query/src/workspace-access.ts'
+import { workspaceAccess } from './workspace-access.ts'
 
 /** Cordis plugin name used by Loader diagnostics. */
 export const name = 'tool-session-rewind'
